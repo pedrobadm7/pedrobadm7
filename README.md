@@ -1,6 +1,6 @@
 ### Welcome to my profile. 👋
 
-- 🔭 I’m currently Software Engineer at Floki Inu
+- 🔭 Software Engineer
 - 📫 Contact me: pedrobars7a@gmail.com
 - 💼 My Portfolio: [pedrobarrosdev.com.br](https://pedrobarrosdev.com.br/)
 
